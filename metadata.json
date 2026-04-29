@@ -1,6 +1,0 @@
-{
-  "name": "Zehn AI",
-  "description": "Gemini yordamida ishlaydigan aqlli chatbot.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["GEMINI_CHAT"]
-}
